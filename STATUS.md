@@ -37,20 +37,20 @@ Son işlemler:
 | 2026-12-14 | Gradient Boosting ML | SAT | NVDA | 127.31 | 81.81 | Model yükseliş ihtimalini <=%52 gördü |
 | 2026-12-14 | Gradient Boosting ML | SAT | TSLA | 357.1 | 93.89 | Model yükseliş ihtimalini <=%52 gördü |
 
-**Son veri:** 2026-12-15 | **Takip gunu:** 38 | **Baslangic:** 2026-10-22
+**Son veri:** 2026-12-14 | **Takip gunu:** 37 | **Baslangic:** 2026-10-22
 
-Al-ve-tut referansi: %-14.79. Referansi gecen: SMA 20/100 Kesişim, Bollinger Dönüş, MACD Trend, ML: Gradient Boosting (walk-forward), RSI Ortalamaya Dönüş, 6 Ay Momentum, ML: Lojistik (walk-forward).
+Al-ve-tut referansi: %-14.60. Referansi gecen: Bollinger Dönüş, SMA 20/100 Kesişim, ML: Gradient Boosting (walk-forward), MACD Trend, RSI Ortalamaya Dönüş, 6 Ay Momentum, ML: Lojistik (walk-forward).
 
 | Strateji | Getiri % | Maks. dusus % | Sepet pozisyonu (son sinyal) |
 |---|---:|---:|---:|
-| SMA 20/100 Kesişim | -5.27 | -6.02 | 2/10 hisse |
-| Bollinger Dönüş | -5.77 | -6.90 | 5/10 hisse |
-| MACD Trend | -9.65 | -9.41 | 0/10 hisse |
-| ML: Gradient Boosting (walk-forward) | -9.88 | -9.40 | 5/10 hisse |
-| RSI Ortalamaya Dönüş | -10.25 | -10.74 | 8/10 hisse |
-| 6 Ay Momentum | -10.51 | -10.22 | 4/10 hisse |
-| ML: Lojistik (walk-forward) | -12.48 | -11.85 | 7/10 hisse |
-| Buy & Hold (referans) | -14.79 | -14.70 | 10/10 hisse |
+| Bollinger Dönüş | -5.31 | -6.90 | 5/10 hisse |
+| SMA 20/100 Kesişim | -5.36 | -6.02 | 2/10 hisse |
+| ML: Gradient Boosting (walk-forward) | -9.03 | -9.40 | 5/10 hisse |
+| MACD Trend | -9.68 | -9.41 | 0/10 hisse |
+| RSI Ortalamaya Dönüş | -9.88 | -10.38 | 8/10 hisse |
+| 6 Ay Momentum | -10.37 | -10.07 | 4/10 hisse |
+| ML: Lojistik (walk-forward) | -12.36 | -11.85 | 7/10 hisse |
+| Buy & Hold (referans) | -14.60 | -14.51 | 10/10 hisse |
 
 Son sinyal tarihi: 2026-12-15. Sanal portfoy, gercek para yok. Yatirim tavsiyesi degildir.
 
