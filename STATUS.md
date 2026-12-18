@@ -46,7 +46,7 @@ Al-ve-tut referansi: %-15.21. Referansi gecen: SMA 20/100 Kesişim, Bollinger D�
 | SMA 20/100 Kesişim | -5.52 | -6.02 | 2/10 hisse |
 | Bollinger Dönüş | -5.88 | -6.90 | 6/10 hisse |
 | MACD Trend | -9.78 | -9.52 | 0/10 hisse |
-| ML: Gradient Boosting (walk-forward) | -10.32 | -9.96 | 4/10 hisse |
+| ML: Gradient Boosting (walk-forward) | -9.84 | -9.63 | 4/10 hisse |
 | RSI Ortalamaya Dönüş | -10.33 | -11.53 | 8/10 hisse |
 | 6 Ay Momentum | -11.02 | -10.73 | 4/10 hisse |
 | ML: Lojistik (walk-forward) | -12.71 | -12.44 | 7/10 hisse |
