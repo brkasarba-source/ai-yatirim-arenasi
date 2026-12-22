@@ -2,57 +2,57 @@
 
 ## Bot ligi: her bota 1000 $ sanal bütçe
 
-Başlangıç 2026-10-22 | son veri 2026-12-17 | işlem günü 39. Karar kapanışta, uygulama ertesi gün açılışta, maliyet %0,15.
+Başlangıç 2026-10-22 | son veri 2026-12-21 | işlem günü 41. Karar kapanışta, uygulama ertesi gün açılışta, maliyet %0,15.
 
 | Bot | Değer $ | Getiri % | Maks. düşüş % | Pozisyon | İşlem |
 |---|---:|---:|---:|---:|---:|
 | FinRL PPO | 995.41 | -0.46 | -0.64 | 5 | 11 |
 | freqtrade RSI | 989.53 | -1.05 | -1.33 | 4 | 4 |
 | FinRL A2C | 979.51 | -2.05 | -4.39 | 9 | 50 |
+| Bollinger | 977.27 | -2.27 | -6.75 | 4 | 28 |
 | qlib LightGBM | 973.86 | -2.61 | -4.85 | 5 | 45 |
-| SMA 20/100 | 963.95 | -3.60 | -6.12 | 2 | 14 |
-| Bollinger | 961.67 | -3.83 | -6.75 | 6 | 26 |
-| Lojistik ML | 940.67 | -5.93 | -11.04 | 7 | 27 |
-| RSI | 922.62 | -7.74 | -10.87 | 8 | 8 |
-| MACD | 917.44 | -8.26 | -9.10 | 0 | 36 |
-| Gradient Boosting ML | 914.44 | -8.56 | -11.40 | 4 | 126 |
-| Trend EW (bizim bot) | 908.17 | -9.18 | -10.62 | 2 | 32 |
-| Momentum 6 ay | 901.99 | -9.80 | -11.96 | 4 | 30 |
-| Al-ve-tut (referans) | 898.94 | -10.11 | -15.31 | 10 | 10 |
+| SMA 20/100 | 971.91 | -2.81 | -6.12 | 2 | 14 |
+| Lojistik ML | 951.92 | -4.81 | -11.04 | 6 | 30 |
+| RSI | 943.02 | -5.70 | -10.87 | 8 | 8 |
+| Gradient Boosting ML | 928.34 | -7.17 | -11.40 | 6 | 134 |
+| Al-ve-tut (referans) | 927.51 | -7.25 | -15.31 | 10 | 10 |
+| MACD | 920.48 | -7.95 | -9.10 | 5 | 41 |
+| Momentum 6 ay | 916.45 | -8.35 | -11.96 | 4 | 30 |
+| Trend EW (bizim bot) | 915.13 | -8.49 | -10.62 | 3 | 33 |
 
 Son işlemler:
 
 | Tarih | Bot | İşlem | Hisse | Fiyat $ | Tutar $ | Neden |
 |---|---|---|---|---:|---:|---|
-| 2026-12-17 | Gradient Boosting ML | SAT | AMZN | 254.8 | 91.81 | Model yükseliş ihtimalini <=%52 gördü |
-| 2026-12-17 | Gradient Boosting ML | SAT | NVDA | 130.41 | 96.25 | Model yükseliş ihtimalini <=%52 gördü |
-| 2026-12-17 | Gradient Boosting ML | AL | GOOGL | 271.09 | 90.77 | Model yarın için yükseliş ihtimalini >%52 gördü |
-| 2026-12-17 | Bollinger | AL | SPY | 704.91 | 95.14 | Fiyat alt Bollinger bandının altına düştü (aşırı satım) |
-| 2026-12-16 | RSI | AL | AAPL | 326.58 | 89.3 | RSI 30'un altına indi (aşırı satım) |
-| 2026-12-16 | MACD | SAT | QQQ | 635.36 | 93.43 | MACD sinyal çizgisini aşağı kesti |
-| 2026-12-16 | Gradient Boosting ML | SAT | GOOGL | 263.29 | 89.02 | Model yükseliş ihtimalini <=%52 gördü |
-| 2026-12-16 | Gradient Boosting ML | SAT | XOM | 146.98 | 89.97 | Model yükseliş ihtimalini <=%52 gördü |
-| 2026-12-15 | SMA 20/100 | SAT | AMZN | 257.92 | 103.64 | 20 günlük ort. 100 günlüğün altına indi (trend aşağı) |
-| 2026-12-15 | MACD | SAT | GOOGL | 268.84 | 92.59 | MACD sinyal çizgisini aşağı kesti |
-| 2026-12-15 | Lojistik ML | SAT | TSLA | 375.72 | 95.59 | Model yükseliş ihtimalini <=%52 gördü |
-| 2026-12-15 | Gradient Boosting ML | SAT | QQQ | 637.43 | 90.52 | Model yükseliş ihtimalini <=%52 gördü |
+| 2026-12-21 | Trend EW (bizim bot) | AL | MSFT | 460.55 | 91.33 | Kapanış 200 günlük ort. üstünde ve 126 günlük getiri pozitif |
+| 2026-12-21 | MACD | AL | SPY | 731.34 | 92.43 | MACD sinyal çizgisini yukarı kesti |
+| 2026-12-21 | MACD | AL | AMZN | 267.86 | 92.43 | MACD sinyal çizgisini yukarı kesti |
+| 2026-12-21 | MACD | AL | GOOGL | 294.53 | 92.43 | MACD sinyal çizgisini yukarı kesti |
+| 2026-12-21 | Lojistik ML | AL | NVDA | 145.02 | 95.27 | Model yarın için yükseliş ihtimalini >%52 gördü |
+| 2026-12-21 | Gradient Boosting ML | SAT | GOOGL | 294.53 | 98.62 | Model yükseliş ihtimalini <=%52 gördü |
+| 2026-12-21 | Gradient Boosting ML | SAT | XOM | 154.98 | 93.34 | Model yükseliş ihtimalini <=%52 gördü |
+| 2026-12-21 | Gradient Boosting ML | AL | SPY | 731.34 | 92.72 | Model yarın için yükseliş ihtimalini >%52 gördü |
+| 2026-12-21 | Gradient Boosting ML | AL | QQQ | 679.91 | 92.72 | Model yarın için yükseliş ihtimalini >%52 gördü |
+| 2026-12-21 | Gradient Boosting ML | AL | AMZN | 267.86 | 92.72 | Model yarın için yükseliş ihtimalini >%52 gördü |
+| 2026-12-21 | Bollinger | SAT | NVDA | 145.02 | 68.73 | Fiyat orta banda geri döndü |
+| 2026-12-18 | MACD | AL | QQQ | 663.72 | 91.74 | MACD sinyal çizgisini yukarı kesti |
 
-**Son veri:** 2026-12-17 | **Takip gunu:** 40 | **Baslangic:** 2026-10-22
+**Son veri:** 2026-12-21 | **Takip gunu:** 42 | **Baslangic:** 2026-10-22
 
-Al-ve-tut referansi: %-11.68. Referansi gecen: Bollinger Dönüş, SMA 20/100 Kesişim, RSI Ortalamaya Dönüş, ML: Gradient Boosting (walk-forward), MACD Trend, ML: Lojistik (walk-forward), 6 Ay Momentum.
+Al-ve-tut referansi: %-8.83. Referansi gecen: Bollinger Dönüş, SMA 20/100 Kesişim, RSI Ortalamaya Dönüş, ML: Gradient Boosting (walk-forward), ML: Lojistik (walk-forward), 6 Ay Momentum.
 
 | Strateji | Getiri % | Maks. dusus % | Sepet pozisyonu (son sinyal) |
 |---|---:|---:|---:|
-| Bollinger Dönüş | -3.53 | -6.90 | 5/10 hisse |
-| SMA 20/100 Kesişim | -5.14 | -6.02 | 2/10 hisse |
-| RSI Ortalamaya Dönüş | -7.22 | -11.53 | 8/10 hisse |
-| ML: Gradient Boosting (walk-forward) | -9.16 | -9.96 | 5/10 hisse |
-| MACD Trend | -9.78 | -9.52 | 2/10 hisse |
-| ML: Lojistik (walk-forward) | -9.82 | -12.44 | 5/10 hisse |
-| 6 Ay Momentum | -10.08 | -10.73 | 4/10 hisse |
-| Buy & Hold (referans) | -11.68 | -15.74 | 10/10 hisse |
+| Bollinger Dönüş | -1.97 | -6.90 | 4/10 hisse |
+| SMA 20/100 Kesişim | -4.36 | -6.02 | 2/10 hisse |
+| RSI Ortalamaya Dönüş | -4.98 | -11.53 | 8/10 hisse |
+| ML: Gradient Boosting (walk-forward) | -7.77 | -9.96 | 6/10 hisse |
+| ML: Lojistik (walk-forward) | -8.39 | -12.44 | 6/10 hisse |
+| 6 Ay Momentum | -8.63 | -10.73 | 6/10 hisse |
+| Buy & Hold (referans) | -8.83 | -15.74 | 10/10 hisse |
+| MACD Trend | -8.97 | -9.52 | 7/10 hisse |
 
-Son sinyal tarihi: 2026-12-17. Sanal portfoy, gercek para yok. Yatirim tavsiyesi degildir.
+Son sinyal tarihi: 2026-12-21. Sanal portfoy, gercek para yok. Yatirim tavsiyesi degildir.
 
 ## Gercek repolar: FinRL ve qlib (2025 ve 2026 testi)
 
