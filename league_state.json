@@ -298,9 +298,17 @@
     [
      "2026-12-21",
      927.51
+    ],
+    [
+     "2026-12-22",
+     926.08
+    ],
+    [
+     "2026-12-23",
+     932.51
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "SMA 20/100": {
    "cash": 769.0325051985778,
@@ -314,7 +322,7 @@
     "AAPL": 1.0,
     "MSFT": 0.0,
     "NVDA": 0.0,
-    "AMZN": 0.0,
+    "AMZN": 1.0,
     "GOOGL": 0.0,
     "TSLA": 1.0,
     "JPM": 0.0,
@@ -630,29 +638,36 @@
     [
      "2026-12-21",
      971.91
+    ],
+    [
+     "2026-12-22",
+     971.94
+    ],
+    [
+     "2026-12-23",
+     972.7
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "Bollinger": {
-   "cash": 600.5883132808312,
+   "cash": 699.597877570744,
    "pos": {
     "JPM": 0.30417517726678134,
     "MSFT": 0.19525014642684121,
-    "AAPL": 0.28099387026327316,
-    "XOM": 0.6282999438646576
+    "AAPL": 0.28099387026327316
    },
    "pending": {
     "SPY": 0.0,
     "QQQ": 0.0,
     "AAPL": 1.0,
-    "MSFT": 1.0,
+    "MSFT": 0.0,
     "NVDA": 0.0,
     "AMZN": 0.0,
     "GOOGL": 0.0,
     "TSLA": 0.0,
     "JPM": 1.0,
-    "XOM": 1.0
+    "XOM": 0.0
    },
    "trades": [
     {
@@ -934,6 +949,16 @@
      "value": 68.73,
      "fee": 0.1,
      "reason": "Fiyat orta banda geri d\u00f6nd\u00fc"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "XOM",
+     "side": "SAT",
+     "shares": 0.6283,
+     "price": 157.82,
+     "value": 99.16,
+     "fee": 0.15,
+     "reason": "Fiyat orta banda geri d\u00f6nd\u00fc"
     }
    ],
    "equity": [
@@ -1104,9 +1129,17 @@
     [
      "2026-12-21",
      977.27
+    ],
+    [
+     "2026-12-22",
+     979.39
+    ],
+    [
+     "2026-12-23",
+     979.66
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "RSI": {
    "cash": 226.69970452605207,
@@ -1382,17 +1415,26 @@
     [
      "2026-12-21",
      943.02
+    ],
+    [
+     "2026-12-22",
+     940.28
+    ],
+    [
+     "2026-12-23",
+     946.04
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "Momentum 6 ay": {
-   "cash": 546.2459326732622,
+   "cash": 453.8202904216143,
    "pos": {
     "AAPL": 0.2864344678007728,
     "MSFT": 0.19314340898116852,
     "XOM": 0.5575068446351196,
-    "AMZN": 0.35871144030805746
+    "AMZN": 0.35871144030805746,
+    "TSLA": 0.23745171641084045
    },
    "pending": {
     "SPY": 1.0,
@@ -1706,6 +1748,36 @@
      "value": 90.11,
      "fee": 0.14,
      "reason": "Son 126 g\u00fcnl\u00fck getiri negatife d\u00f6nd\u00fc"
+    },
+    {
+     "date": "2026-12-22",
+     "tic": "SPY",
+     "side": "AL",
+     "shares": 0.126166,
+     "price": 728.9,
+     "value": 91.96,
+     "fee": 0.14,
+     "reason": "Son 126 g\u00fcnl\u00fck getiri pozitif"
+    },
+    {
+     "date": "2026-12-22",
+     "tic": "TSLA",
+     "side": "AL",
+     "shares": 0.237452,
+     "price": 387.29,
+     "value": 91.96,
+     "fee": 0.14,
+     "reason": "Son 126 g\u00fcnl\u00fck getiri pozitif"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "SPY",
+     "side": "SAT",
+     "shares": 0.126166,
+     "price": 728.51,
+     "value": 91.91,
+     "fee": 0.14,
+     "reason": "Son 126 g\u00fcnl\u00fck getiri negatife d\u00f6nd\u00fc"
     }
    ],
    "equity": [
@@ -1876,9 +1948,17 @@
     [
      "2026-12-21",
      916.45
+    ],
+    [
+     "2026-12-22",
+     919.89
+    ],
+    [
+     "2026-12-23",
+     921.11
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "Lojistik ML": {
    "cash": 385.1004666068118,
@@ -2372,19 +2452,29 @@
     [
      "2026-12-21",
      951.92
+    ],
+    [
+     "2026-12-22",
+     947.11
+    ],
+    [
+     "2026-12-23",
+     953.52
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "Trend EW (bizim bot)": {
-   "cash": 629.7738172521481,
+   "cash": 446.0868396791801,
    "pos": {
     "AAPL": 0.2864344678007728,
     "AMZN": 0.3575852103953641,
-    "MSFT": 0.198311892456698
+    "MSFT": 0.198311892456698,
+    "TSLA": 0.23671124433559518,
+    "XOM": 0.5812695202416432
    },
    "pending": {
-    "SPY": 0.0,
+    "SPY": 1.0,
     "QQQ": 0.0,
     "AAPL": 1.0,
     "MSFT": 1.0,
@@ -2393,7 +2483,7 @@
     "GOOGL": 0.0,
     "TSLA": 1.0,
     "JPM": 0.0,
-    "XOM": 0.0
+    "XOM": 1.0
    },
    "trades": [
     {
@@ -2725,6 +2815,26 @@
      "value": 91.33,
      "fee": 0.14,
      "reason": "Kapan\u0131\u015f 200 g\u00fcnl\u00fck ort. \u00fcst\u00fcnde ve 126 g\u00fcnl\u00fck getiri pozitif"
+    },
+    {
+     "date": "2026-12-22",
+     "tic": "TSLA",
+     "side": "AL",
+     "shares": 0.236711,
+     "price": 387.29,
+     "value": 91.68,
+     "fee": 0.14,
+     "reason": "Kapan\u0131\u015f 200 g\u00fcnl\u00fck ort. \u00fcst\u00fcnde ve 126 g\u00fcnl\u00fck getiri pozitif"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "XOM",
+     "side": "AL",
+     "shares": 0.58127,
+     "price": 157.82,
+     "value": 91.74,
+     "fee": 0.14,
+     "reason": "Kapan\u0131\u015f 200 g\u00fcnl\u00fck ort. \u00fcst\u00fcnde ve 126 g\u00fcnl\u00fck getiri pozitif"
     }
    ],
    "equity": [
@@ -2895,18 +3005,30 @@
     [
      "2026-12-21",
      915.13
+    ],
+    [
+     "2026-12-22",
+     917.19
+    ],
+    [
+     "2026-12-23",
+     918.94
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "MACD": {
-   "cash": 455.9762802334425,
+   "cash": 89.53556980456295,
    "pos": {
     "QQQ": 0.13822702324013,
     "NVDA": 0.6663103761085053,
     "SPY": 0.1263829705720079,
     "AMZN": 0.3450643251954729,
-    "GOOGL": 0.31381837325666395
+    "GOOGL": 0.31381837325666395,
+    "MSFT": 0.19855200552295282,
+    "TSLA": 0.2360845788065674,
+    "JPM": 0.29663772371687197,
+    "XOM": 0.5798551103768175
    },
    "pending": {
     "SPY": 1.0,
@@ -2917,8 +3039,8 @@
     "AMZN": 1.0,
     "GOOGL": 1.0,
     "TSLA": 1.0,
-    "JPM": 0.0,
-    "XOM": 0.0
+    "JPM": 1.0,
+    "XOM": 1.0
    },
    "trades": [
     {
@@ -3330,6 +3452,46 @@
      "value": 92.43,
      "fee": 0.14,
      "reason": "MACD sinyal \u00e7izgisini yukar\u0131 kesti"
+    },
+    {
+     "date": "2026-12-22",
+     "tic": "MSFT",
+     "side": "AL",
+     "shares": 0.198552,
+     "price": 460.5,
+     "value": 91.43,
+     "fee": 0.14,
+     "reason": "MACD sinyal \u00e7izgisini yukar\u0131 kesti"
+    },
+    {
+     "date": "2026-12-22",
+     "tic": "TSLA",
+     "side": "AL",
+     "shares": 0.236085,
+     "price": 387.29,
+     "value": 91.43,
+     "fee": 0.14,
+     "reason": "MACD sinyal \u00e7izgisini yukar\u0131 kesti"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "JPM",
+     "side": "AL",
+     "shares": 0.296638,
+     "price": 308.5,
+     "value": 91.51,
+     "fee": 0.14,
+     "reason": "MACD sinyal \u00e7izgisini yukar\u0131 kesti"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "XOM",
+     "side": "AL",
+     "shares": 0.579855,
+     "price": 157.82,
+     "value": 91.51,
+     "fee": 0.14,
+     "reason": "MACD sinyal \u00e7izgisini yukar\u0131 kesti"
     }
    ],
    "equity": [
@@ -3500,31 +3662,39 @@
     [
      "2026-12-21",
      920.48
+    ],
+    [
+     "2026-12-22",
+     916.16
+    ],
+    [
+     "2026-12-23",
+     923.26
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "Gradient Boosting ML": {
-   "cash": 371.12412166231945,
+   "cash": 371.31745516961155,
    "pos": {
     "AAPL": 0.2660847462683323,
     "MSFT": 0.20789185032619317,
     "JPM": 0.3017331735811806,
     "SPY": 0.12678492165601166,
-    "QQQ": 0.13637524329866768,
-    "AMZN": 0.3461617751045516
+    "NVDA": 0.6942992310074009,
+    "XOM": 0.5891116984667204
    },
    "pending": {
     "SPY": 1.0,
-    "QQQ": 0.0,
+    "QQQ": 1.0,
     "AAPL": 1.0,
-    "MSFT": 1.0,
+    "MSFT": 0.0,
     "NVDA": 0.0,
-    "AMZN": 1.0,
-    "GOOGL": 0.0,
-    "TSLA": 1.0,
+    "AMZN": 0.0,
+    "GOOGL": 1.0,
+    "TSLA": 0.0,
     "JPM": 1.0,
-    "XOM": 0.0
+    "XOM": 1.0
    },
    "trades": [
     {
@@ -4866,6 +5036,66 @@
      "value": 92.72,
      "fee": 0.14,
      "reason": "Model yar\u0131n i\u00e7in y\u00fckseli\u015f ihtimalini >%52 g\u00f6rd\u00fc"
+    },
+    {
+     "date": "2026-12-22",
+     "tic": "QQQ",
+     "side": "SAT",
+     "shares": 0.136375,
+     "price": 670.2,
+     "value": 91.4,
+     "fee": 0.14,
+     "reason": "Model y\u00fckseli\u015f ihtimalini <=%52 g\u00f6rd\u00fc"
+    },
+    {
+     "date": "2026-12-22",
+     "tic": "TSLA",
+     "side": "AL",
+     "shares": 0.239787,
+     "price": 387.29,
+     "value": 92.87,
+     "fee": 0.14,
+     "reason": "Model yar\u0131n i\u00e7in y\u00fckseli\u015f ihtimalini >%52 g\u00f6rd\u00fc"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "AMZN",
+     "side": "SAT",
+     "shares": 0.346162,
+     "price": 273.1,
+     "value": 94.54,
+     "fee": 0.14,
+     "reason": "Model y\u00fckseli\u015f ihtimalini <=%52 g\u00f6rd\u00fc"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "TSLA",
+     "side": "SAT",
+     "shares": 0.239787,
+     "price": 391.64,
+     "value": 93.91,
+     "fee": 0.14,
+     "reason": "Model y\u00fckseli\u015f ihtimalini <=%52 g\u00f6rd\u00fc"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "NVDA",
+     "side": "AL",
+     "shares": 0.694299,
+     "price": 133.91,
+     "value": 92.97,
+     "fee": 0.14,
+     "reason": "Model yar\u0131n i\u00e7in y\u00fckseli\u015f ihtimalini >%52 g\u00f6rd\u00fc"
+    },
+    {
+     "date": "2026-12-23",
+     "tic": "XOM",
+     "side": "AL",
+     "shares": 0.589112,
+     "price": 157.82,
+     "value": 92.97,
+     "fee": 0.14,
+     "reason": "Model yar\u0131n i\u00e7in y\u00fckseli\u015f ihtimalini >%52 g\u00f6rd\u00fc"
     }
    ],
    "equity": [
@@ -5036,9 +5266,17 @@
     [
      "2026-12-21",
      928.34
+    ],
+    [
+     "2026-12-22",
+     929.31
+    ],
+    [
+     "2026-12-23",
+     935.99
     ]
    ],
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-23"
   },
   "FinRL PPO": {
    "cash": 740.3594472187779,
