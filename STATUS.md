@@ -46,7 +46,7 @@ Al-ve-tut referansi: %-9.58. Referansi gecen: Bollinger Dönüş, SMA 20/100 Kes
 | Bollinger Dönüş | -1.55 | -6.90 | 0/10 hisse |
 | SMA 20/100 Kesişim | -4.66 | -6.02 | 3/10 hisse |
 | RSI Ortalamaya Dönüş | -5.50 | -11.53 | 5/10 hisse |
-| ML: Gradient Boosting (walk-forward) | -7.80 | -9.96 | 8/10 hisse |
+| ML: Gradient Boosting (walk-forward) | -7.49 | -9.75 | 8/10 hisse |
 | 6 Ay Momentum | -8.54 | -10.73 | 4/10 hisse |
 | ML: Lojistik (walk-forward) | -9.09 | -12.44 | 7/10 hisse |
 | Buy & Hold (referans) | -9.58 | -15.74 | 10/10 hisse |
